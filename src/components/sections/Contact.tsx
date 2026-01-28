@@ -32,6 +32,7 @@ export const Contact = () => {
                             target="_blank"
                             rel="noopener noreferrer"
                             className={styles.socialBtn}
+                            aria-label="LinkedIn Profile"
                         >
                             <Linkedin size={24} />
                         </a>
@@ -40,6 +41,7 @@ export const Contact = () => {
                             target="_blank"
                             rel="noopener noreferrer"
                             className={styles.socialBtn}
+                            aria-label="GitHub Profile"
                         >
                             <Github size={24} />
                         </a>

@@ -38,13 +38,25 @@ export const Navbar = () => {
                 </div>
 
                 <div className={styles.socials}>
-                    <a href={portfolioData.personalInfo.contact.github} className={styles.socialIcon}>
+                    <a
+                        href={portfolioData.personalInfo.contact.github}
+                        className={styles.socialIcon}
+                        aria-label="GitHub Profile"
+                    >
                         <Github size={20} />
                     </a>
-                    <a href={portfolioData.personalInfo.contact.linkedin} className={styles.socialIcon}>
+                    <a
+                        href={portfolioData.personalInfo.contact.linkedin}
+                        className={styles.socialIcon}
+                        aria-label="LinkedIn Profile"
+                    >
                         <Linkedin size={20} />
                     </a>
-                    <a href={`mailto:${portfolioData.personalInfo.contact.email}`} className={styles.socialIcon}>
+                    <a
+                        href={`mailto:${portfolioData.personalInfo.contact.email}`}
+                        className={styles.socialIcon}
+                        aria-label="Send Email"
+                    >
                         <Mail size={20} />
                     </a>
                 </div>
